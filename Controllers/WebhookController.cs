@@ -17,7 +17,7 @@ namespace Webhook.Controllers
             // Load .env file from the root directory
             Env.Load();
 
-            var scalekitUrl = Environment.GetEnvironmentVariable("SCALEKIT_ENV_URL");
+            var scalekitUrl = Environment.GetEnvironmentVariable("SCALEKIT_ENVIRONMENT_URL");
             var clientId = Environment.GetEnvironmentVariable("SCALEKIT_CLIENT_ID");
             var clientSecret = Environment.GetEnvironmentVariable("SCALEKIT_CLIENT_SECRET");
             _redirectUri = Environment.GetEnvironmentVariable("AUTH_REDIRECT_URI") ?? string.Empty;
